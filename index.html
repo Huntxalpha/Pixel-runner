@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pixel Runner – Night Escape</title>
+  <meta name="theme-color" content="#0a0f1f"/>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pixel Runner – Night Escape">
+  <meta property="og:description" content="Évite les obstacles et bats ton record ! Clique/Space pour sauter.">
+  <meta property="og:image" content="og_image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="og_image.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game" width="480" height="320"></canvas>
+    <div id="start" class="overlay">
+      <h1>PIXEL RUNNER</h1>
+      <p>Évite les obstacles et bats ton record !</p>
+      <button id="play">Jouer</button>
+    </div>
+    <div id="gameover" class="overlay" hidden>
+      <h1>Game Over</h1>
+      <p>Score : <span id="finalScore">0</span></p>
+      <p>Meilleur : <span id="best">0</span></p>
+      <div class="row">
+        <button id="retry">Rejouer</button>
+        <button id="share">Partager</button>
+      </div>
+      <p class="small">Astuce : clique/Espace pour sauter par-dessus les obstacles rouges.</p>
+    </div>
+    <div id="hud">
+      <span>Score : <span id="score">0</span></span>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

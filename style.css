@@ -1,0 +1,17 @@
+:root{
+  --bg1:#0a0f1f; --bg2:#1b2a44;
+  --text:#ffffff; --panel:rgba(0,0,0,.6);
+}
+*{box-sizing:border-box}
+html,body{height:100%; margin:0; color:var(--text); background:linear-gradient(160deg,var(--bg1),var(--bg2));}
+#game-container{position:relative; width:480px; margin:0 auto}
+canvas{display:block; width:480px; height:320px; border:4px solid #2a334a; image-rendering:pixelated; background:#001}
+#hud{position:absolute; top:6px; left:6px; background:var(--panel); padding:6px 10px; border-radius:8px; font-family:monospace; font-size:14px}
+.overlay{position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:10px; background:rgba(0,0,0,.65)}
+.overlay[hidden]{display:none !important}
+.overlay h1{font-family:monospace; letter-spacing:2px; margin:0 0 6px}
+.overlay p{margin:0}
+button{appearance:none; border:0; background:#2ecc71; color:#001; font-weight:700; padding:10px 16px; border-radius:999px; cursor:pointer}
+button:hover{filter:brightness(1.05)}
+.row{display:flex; gap:10px}
+.small{opacity:.8; font-size:12px}
